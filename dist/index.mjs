@@ -1,0 +1,2 @@
+import{jsx as o}from"react/jsx-runtime";var r=()=>o("div",{style:{padding:"20px",background:"#f0f2f5",borderRadius:"8px"},children:o("h1",{children:"Hello from UI Library!"})});export{r as HelloWorld};
+//# sourceMappingURL=index.mjs.map
